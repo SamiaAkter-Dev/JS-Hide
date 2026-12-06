@@ -1,0 +1,35 @@
+.container{
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    margin: auto;
+
+}
+
+
+.background{
+     background: rgb(57, 173, 158);
+     width: 200px;
+     padding: 100px;
+     margin: auto;
+     border-radius: 10px;
+     j
+}
+
+body{
+    background: pink;
+}
+
+#hide{
+    background-color: palevioletred;
+    padding: 10px 20px; 
+    border: 2px solid purple;
+    border-radius: 10px;
+}
+
+#visible{
+    background-color: palevioletred;
+    padding: 10px 20px; 
+    border: 2px solid purple;
+    border-radius: 10px;
+}
